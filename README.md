@@ -1,1 +1,1 @@
-# Simula-o-Lyra---Solu-o-em-Python
+# Simulação Lyra - Solução em Python
